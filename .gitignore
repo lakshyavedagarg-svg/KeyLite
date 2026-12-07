@@ -1,0 +1,11 @@
+# Compiled binaries
+keylite
+*.o
+*.out
+
+# macOS
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
